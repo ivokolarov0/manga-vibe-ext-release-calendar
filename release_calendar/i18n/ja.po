@@ -1,0 +1,126 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Release calendar\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "about every {n} day"
+msgid_plural "about every {n} days"
+msgstr[0] "約{n}日ごと"
+
+msgid "All series"
+msgstr "すべてのシリーズ"
+
+msgid "Asking MangaUpdates about {n} series: the first dates come within the hour."
+msgid_plural "Asking MangaUpdates about {n} series: the first dates come within the hour."
+msgstr[0] "MangaUpdates に {n} シリーズを問い合わせ中です。1時間以内に最初の日付が届きます。"
+
+msgid "Ch {n}"
+msgstr "{n} 話"
+
+msgid "Check for releases now"
+msgstr "今すぐ発売情報を確認"
+
+msgid "Checking {n} series in the background"
+msgid_plural "Checking {n} series in the background"
+msgstr[0] "{n} シリーズをバックグラウンドで確認中"
+
+msgid "Coming up"
+msgstr "近日発売"
+
+msgid "Connects to api.mangaupdates.com for the series matched there (about once a day each)"
+msgstr "そこで照合されたシリーズについて api.mangaupdates.com に接続します（各シリーズ1日1回程度）"
+
+msgid "Estimate"
+msgstr "予想"
+
+msgid "Every series is up to date"
+msgstr "すべてのシリーズが最新です"
+
+msgid "Faded covers are estimates; a red edge: out, but not in your library."
+msgstr "薄い表紙は予想です。赤い枠：発売済みだがライブラリにないもの。"
+
+msgid "Favorites"
+msgstr "お気に入り"
+
+msgid "Home: Coming up"
+msgstr "ホーム：近日発売"
+
+msgid "in {n} day"
+msgid_plural "in {n} days"
+msgstr[0] "{n}日後"
+
+msgid "Keeps each series' latest releases in MangaVibe's database"
+msgstr "各シリーズの最新の発売情報を MangaVibe のデータベースに保存します"
+
+msgid "List"
+msgstr "リスト"
+
+msgid "Loading…"
+msgstr "読み込み中…"
+
+msgid "Month"
+msgstr "月"
+
+msgid "Next month"
+msgstr "次の月"
+
+msgid "No series is matched on MangaUpdates yet. The dates come from there: match your series with MangaUpdates or MangaBaka (Metadata) first."
+msgstr "MangaUpdates と照合されたシリーズはまだありません。日付はそこから取得します。まずシリーズを MangaUpdates か MangaBaka と照合してください（メタデータ）。"
+
+msgid "Not in your library"
+msgstr "ライブラリにありません"
+
+msgid "Nothing expected soon for the series you follow (reading, planned, on hold or favorites)."
+msgstr "フォロー中のシリーズ（読書中・読みたい・中断中・お気に入り）に近日発売の予定はありません。"
+
+msgid "Nothing expected soon."
+msgstr "近日発売の予定はありません。"
+
+msgid "Out lately"
+msgstr "最近発売"
+
+msgid "Previous month"
+msgstr "前の月"
+
+msgid "Release calendar"
+msgstr "発売カレンダー"
+
+msgid "Releases"
+msgstr "発売情報"
+
+msgid "Releases: the chapters coming up for the series you read, and the ones out lately"
+msgstr "発売情報：読んでいるシリーズの次の話と、最近出たもの"
+
+msgid "Series I follow"
+msgstr "フォロー中のシリーズ"
+
+msgid "Show"
+msgstr "表示"
+
+msgid "The next chapters of your series, estimated from how often they came out lately on MangaUpdates (no site gives future dates for manga), and what came out lately."
+msgstr "MangaUpdates での最近の発売間隔から予想した、シリーズの次の話（マンガの今後の発売日を出しているサイトはありません）と、最近発売されたもの。"
+
+msgid "Today"
+msgstr "今日"
+
+msgid "Tomorrow"
+msgstr "明日"
+
+msgid "Try again"
+msgstr "再試行"
+
+msgid "Upcoming chapters of the series you read, estimated from MangaUpdates' recent releases, and the ones out lately that your library doesn't have yet."
+msgstr "読んでいるシリーズの今後の話を MangaUpdates の最近の発売情報から予想し、ライブラリにまだない最近の発売分も表示します。"
+
+msgid "View"
+msgstr "表示"
+
+msgid "Vol {n}"
+msgstr "{n} 巻"
+
+msgid "Yesterday"
+msgstr "昨日"
